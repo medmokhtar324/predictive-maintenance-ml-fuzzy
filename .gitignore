@@ -1,0 +1,25 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.streamlit/secrets.toml
+
+# Keep model artifacts over 20 MB in this ignored directory.
+# Git ignore rules cannot match files by size.
+models/large/
+
+# Editors
+.vscode/
+
+# Temporary files and OS metadata
+*.log
+.DS_Store
+Thumbs.db
